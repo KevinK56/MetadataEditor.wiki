@@ -2,7 +2,7 @@
 
 Welcome to the official documentation and user guide for **Metadata Editor** — the universal, high-performance Windows desktop application for viewing, editing, converting, and managing `.nfo` and `.xml` metadata files for **Kodi**, **Emby**, **Jellyfin**, **Plex**, and **Scene ASCII** releases.
 
-<img width="1915" height="1032" alt="Metadata Editor Main Interface" src="https://github.com/user-attachments/assets/a712a473-06a1-4b1e-a653-1628fdf2e5aa" />
+<img width="960" height="516" alt="Metadata Editor Main Interface" src="https://github.com/user-attachments/assets/a712a473-06a1-4b1e-a653-1628fdf2e5aa" />
 
 ---
 
