@@ -12,7 +12,7 @@ When creating a new file, it is important that you know what time of meta data t
 
 This will open the windows file explorer for you to select a single nfo file to open.
 
-<img width="1358" height="730" alt="image" src="https://github.com/user-attachments/assets/caef4c83-3fda-4a1f-bac8-ca7f494a1ab9" />
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/caef4c83-3fda-4a1f-bac8-ca7f494a1ab9" />
 
 
 ### 
